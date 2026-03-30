@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "File Links Opener",
+  "description": "Apre i link file:// tramite un Native Messaging Host Windows.",
+  "version": "0.1.0",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "file:///*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "File Links Opener"
+  }
+}

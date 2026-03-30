@@ -1,0 +1,9 @@
+{
+  "name": "file_links_opener",
+  "description": "Native Messaging Host per File Links Opener",
+  "path": "C:\\Program Files\\File Links Opener\\flo.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://__EXTENSION_ID__/"
+  ]
+}

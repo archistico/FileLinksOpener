@@ -1,0 +1,1 @@
+go build -o flo.exe flo.go

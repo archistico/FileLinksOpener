@@ -1,0 +1,3 @@
+Copia in C:\Program Files\File Links Opener\
+- flo.exe
+- file_links_opener.chrome-host.json
